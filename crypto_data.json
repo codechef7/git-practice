@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Bitcoin",
+        "symbol": "btc",
+        "price": 70892,
+        "market_cap": 1417994020388
+    },
+    {
+        "name": "Ethereum",
+        "symbol": "eth",
+        "price": 2078.51,
+        "market_cap": 250911950814
+    }
+]
