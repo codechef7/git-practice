@@ -1,0 +1,44 @@
+{
+    "coord": {
+        "lon": 77.4,
+        "lat": 23.2667
+    },
+    "weather": [
+        {
+            "id": 801,
+            "main": "Clouds",
+            "description": "few clouds",
+            "icon": "02n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 30.38,
+        "feels_like": 28.43,
+        "temp_min": 30.38,
+        "temp_max": 30.38,
+        "pressure": 1008,
+        "humidity": 14,
+        "sea_level": 1008,
+        "grnd_level": 952
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 3.2,
+        "deg": 281,
+        "gust": 5.1
+    },
+    "clouds": {
+        "all": 21
+    },
+    "dt": 1773495751,
+    "sys": {
+        "country": "IN",
+        "sunrise": 1773450043,
+        "sunset": 1773493131
+    },
+    "timezone": 19800,
+    "id": 1275841,
+    "name": "Bhopal",
+    "cod": 200
+}
